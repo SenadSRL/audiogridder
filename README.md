@@ -1,3 +1,6 @@
+> **Logic on macOS 15 (Sequoia): AGridder (inst) missing from the instrument list?**
+> Fix + one-click build script: [logic-macos15-fix](logic-macos15-fix/) (download [AG-Logic-macOS15-fix.zip](https://github.com/SenadSRL/audiogridder/raw/master/logic-macos15-fix/AG-Logic-macOS15-fix.zip)).
+
 # AudioGridder
 
 AudioGridder is a network bridge for audio and MIDI that allows for offloading
